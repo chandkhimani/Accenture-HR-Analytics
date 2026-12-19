@@ -1,7 +1,0 @@
-# Temporary files
-*.tmp
-*.log
-*.bak
-
-# Power BI temporary files
-.cache/
